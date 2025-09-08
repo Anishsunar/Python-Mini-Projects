@@ -1,0 +1,1 @@
+A simple prototype of ATM machine. This contains: create username,login, logout, add amount, withdraw amount, check amount etc.
